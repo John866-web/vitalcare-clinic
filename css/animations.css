@@ -1,0 +1,486 @@
+
+/* ==========================================
+   VITALCARE CLINIC
+   PREMIUM ANIMATIONS
+========================================== */
+
+
+/* ==========================================
+   01. KEYFRAMES
+========================================== */
+
+@keyframes loaderMove {
+    0% {
+        transform: translateX(-110%);
+    }
+
+    100% {
+        transform: translateX(230%);
+    }
+}
+
+
+@keyframes floatCard {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(-45px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(125, 170, 80, 0.5);
+    }
+
+    70% {
+        box-shadow: 0 0 0 12px rgba(125, 170, 80, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(125, 170, 80, 0);
+    }
+}
+
+
+@keyframes rotateSlow {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% center;
+    }
+
+    100% {
+        background-position: 200% center;
+    }
+}
+
+
+/* ==========================================
+   02. PAGE INTRO ANIMATIONS
+========================================== */
+
+.announcement-bar {
+    animation: fadeDown 0.7s ease both;
+}
+
+.header {
+    animation: fadeDown 0.8s ease both;
+}
+
+.hero-badge {
+    animation: fadeUp 0.8s 0.2s ease both;
+}
+
+.hero h1 {
+    animation: fadeUp 0.9s 0.35s ease both;
+}
+
+.hero-description {
+    animation: fadeUp 0.9s 0.5s ease both;
+}
+
+.hero-buttons {
+    animation: fadeUp 0.9s 0.65s ease both;
+}
+
+.hero-trust {
+    animation: fadeUp 0.9s 0.8s ease both;
+}
+
+.hero-visual {
+    animation: slideLeft 1s 0.3s ease both;
+}
+
+
+/* ==========================================
+   03. SCROLL REVEAL
+========================================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.reveal-left {
+    opacity: 0;
+    transform: translateX(-45px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal-left.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.reveal-right {
+    opacity: 0;
+    transform: translateX(45px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal-right.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+
+.reveal-scale {
+    opacity: 0;
+    transform: scale(0.9);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal-scale.active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+
+/* ==========================================
+   04. STAGGERED ANIMATIONS
+========================================== */
+
+.reveal-delay-1 {
+    transition-delay: 0.1s;
+}
+
+.reveal-delay-2 {
+    transition-delay: 0.2s;
+}
+
+.reveal-delay-3 {
+    transition-delay: 0.3s;
+}
+
+.reveal-delay-4 {
+    transition-delay: 0.4s;
+}
+
+.reveal-delay-5 {
+    transition-delay: 0.5s;
+}
+
+
+/* ==========================================
+   05. HERO IMAGE EFFECTS
+========================================== */
+
+.hero-image {
+    transition: transform 1s ease;
+}
+
+.hero-image-wrapper:hover .hero-image {
+    transform: scale(1.045);
+}
+
+.hero-visual::after {
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    border: 2px solid rgba(125, 170, 80, 0.4);
+    border-radius: 50%;
+    right: -25px;
+    top: -25px;
+    z-index: -1;
+    animation: rotateSlow 18s linear infinite;
+}
+
+
+/* ==========================================
+   06. SERVICE CARD EFFECTS
+========================================== */
+
+.service-card,
+.doctor-card,
+.contact-card,
+.testimonial-card {
+    will-change: transform;
+}
+
+.service-card:hover .service-number {
+    color: #9FC779;
+    transform: translateY(-3px);
+    transition: var(--transition);
+}
+
+.service-card .service-number {
+    transition: var(--transition);
+}
+
+
+/* ==========================================
+   07. DOCTOR IMAGE EFFECTS
+========================================== */
+
+.doctor-image {
+    position: relative;
+}
+
+.doctor-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(18, 63, 53, 0.15),
+        transparent 50%
+    );
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.doctor-card:hover .doctor-image::after {
+    opacity: 1;
+}
+
+
+/* ==========================================
+   08. BUTTON EFFECTS
+========================================== */
+
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -110%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, 0.18),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: left 0.7s ease;
+}
+
+.btn:hover::before {
+    left: 140%;
+}
+
+.btn i {
+    transition: transform 0.3s ease;
+}
+
+.btn:hover i {
+    transform: translateX(4px);
+}
+
+
+/* ==========================================
+   09. BADGE ANIMATIONS
+========================================== */
+
+.badge-dot {
+    animation: pulse 2s infinite;
+}
+
+
+/* ==========================================
+   10. APPOINTMENT FORM EFFECTS
+========================================== */
+
+.appointment-form-wrapper {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.appointment-form-wrapper:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 30px 65px rgba(0, 0, 0, 0.18);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/* ==========================================
+   11. TESTIMONIAL EFFECTS
+========================================== */
+
+.testimonial-card:hover .testimonial-stars {
+    transform: scale(1.04);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+
+/* ==========================================
+   12. FOOTER EFFECTS
+========================================== */
+
+.footer-logo .logo-icon {
+    transition: transform 0.4s ease;
+}
+
+.footer-logo:hover .logo-icon {
+    transform: rotate(-10deg) scale(1.06);
+}
+
+.social-icons a {
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* ==========================================
+   13. SCROLL PROGRESS READY
+========================================== */
+
+.scroll-progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: var(--accent);
+    z-index: 10000;
+    transition: width 0.1s linear;
+}
+
+
+/* ==========================================
+   14. ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    .reveal,
+    .reveal-left,
+    .reveal-right,
+    .reveal-scale {
+        opacity: 1;
+        transform: none;
+    }
+
+}
+
+
+/* ==========================================
+   END OF ANIMATIONS
+========================================== */

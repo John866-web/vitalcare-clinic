@@ -1,0 +1,1159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Service Details | VITALCARE CLINIC</title>
+
+    <meta name="description" content="Explore professional healthcare services at VITALCARE CLINIC. Better Care. Better Life.">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        /* =================================
+           SERVICE DETAILS PAGE
+        ================================= */
+
+        :root {
+            --detail-green: #123F35;
+            --detail-dark: #0B3028;
+            --detail-accent: #B8D96B;
+            --detail-bg: #F1F8F4;
+            --detail-text: #203B33;
+            --detail-muted: #74847D;
+            --detail-white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #FFFFFF;
+            color: var(--detail-text);
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+        .detail-container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        /* HEADER */
+
+        .detail-header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,0.96);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid #E7EEE9;
+        }
+
+        .detail-nav {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .detail-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .detail-logo-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--detail-green);
+            color: var(--detail-accent);
+            border-radius: 14px;
+            display: grid;
+            place-items: center;
+            font-size: 21px;
+        }
+
+        .detail-logo h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--detail-green);
+        }
+
+        .detail-logo small {
+            display: block;
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: #83928B;
+            margin-top: 3px;
+        }
+
+        .detail-back {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--detail-green);
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .detail-back:hover {
+            color: #779F4C;
+            transform: translateX(-4px);
+        }
+
+        /* HERO */
+
+        .detail-hero {
+            padding: 85px 0;
+            background: linear-gradient(135deg, #F0F8F3, #E4F1E9);
+            overflow: hidden;
+        }
+
+        .detail-hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .detail-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 9px 15px;
+            border-radius: 50px;
+            background: #DCEFE3;
+            color: var(--detail-green);
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-bottom: 25px;
+        }
+
+        .detail-tag span {
+            width: 7px;
+            height: 7px;
+            background: #91BD57;
+            border-radius: 50%;
+        }
+
+        .detail-hero h1 {
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(38px, 5vw, 58px);
+            line-height: 1.15;
+            letter-spacing: -2px;
+            color: var(--detail-green);
+            margin-bottom: 22px;
+        }
+
+        .detail-hero h1 span {
+            color: #84AC50;
+        }
+
+        .detail-description {
+            max-width: 540px;
+            color: #687A71;
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .detail-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .detail-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px 23px;
+            border-radius: 8px;
+            background: var(--detail-green);
+            color: white;
+            font-size: 13px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .detail-btn:hover {
+            background: #1D594A;
+            transform: translateY(-3px);
+        }
+
+        .detail-secondary {
+            background: transparent;
+            color: var(--detail-green);
+            border: 1px solid #C9D9CF;
+        }
+
+        .detail-secondary:hover {
+            background: #FFFFFF;
+            color: var(--detail-green);
+        }
+
+        .detail-hero-image {
+            position: relative;
+            min-width: 0;
+        }
+
+        .detail-hero-image img {
+            display: block;
+            width: 100%;
+            height: 440px;
+            object-fit: cover;
+            border-radius: 24px;
+            box-shadow: 0 25px 60px rgba(18,63,53,0.14);
+        }
+
+        .detail-image-card {
+            position: absolute;
+            left: -25px;
+            bottom: 25px;
+            padding: 17px 20px;
+            background: white;
+            border-radius: 14px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            gap: 13px;
+        }
+
+        .detail-image-card i {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            background: #E5F3E9;
+            color: var(--detail-green);
+            border-radius: 12px;
+        }
+
+        .detail-image-card strong {
+            display: block;
+            color: var(--detail-green);
+            font-size: 13px;
+        }
+
+        .detail-image-card small {
+            display: block;
+            margin-top: 4px;
+            color: #829087;
+            font-size: 10px;
+        }
+
+        /* OVERVIEW */
+
+        .detail-overview {
+            padding: 95px 0;
+        }
+
+        .detail-section-heading {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 55px;
+        }
+
+        .detail-section-heading span {
+            color: #82A84F;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .detail-section-heading h2 {
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(28px, 4vw, 40px);
+            color: var(--detail-green);
+            margin: 15px 0;
+        }
+
+        .detail-section-heading p {
+            color: var(--detail-muted);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .detail-overview-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .overview-card {
+            padding: 32px 27px;
+            border: 1px solid #E8EFEA;
+            border-radius: 18px;
+            background: white;
+            transition: 0.3s;
+        }
+
+        .overview-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 15px 40px rgba(18,63,53,0.08);
+            border-color: #D5E8DA;
+        }
+
+        .overview-icon {
+            width: 54px;
+            height: 54px;
+            display: grid;
+            place-items: center;
+            background: #E5F3E9;
+            color: var(--detail-green);
+            font-size: 21px;
+            border-radius: 15px;
+            margin-bottom: 22px;
+        }
+
+        .overview-card h3 {
+            font-family: 'Manrope', sans-serif;
+            font-size: 17px;
+            margin-bottom: 12px;
+            color: var(--detail-green);
+        }
+
+        .overview-card p {
+            color: var(--detail-muted);
+            font-size: 12px;
+            line-height: 1.9;
+        }
+
+        /* CARE PROCESS */
+
+        .detail-process {
+            padding: 90px 0;
+            background: var(--detail-bg);
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .process-card {
+            position: relative;
+            background: white;
+            padding: 30px;
+            border-radius: 18px;
+        }
+
+        .process-number {
+            width: 42px;
+            height: 42px;
+            display: grid;
+            place-items: center;
+            background: var(--detail-green);
+            color: var(--detail-accent);
+            border-radius: 12px;
+            font-family: 'Manrope', sans-serif;
+            font-weight: 800;
+            margin-bottom: 23px;
+        }
+
+        .process-card h3 {
+            color: var(--detail-green);
+            font-family: 'Manrope', sans-serif;
+            font-size: 17px;
+            margin-bottom: 12px;
+        }
+
+        .process-card p {
+            color: var(--detail-muted);
+            font-size: 12px;
+            line-height: 1.9;
+        }
+
+        /* CTA */
+
+        .detail-cta {
+            padding: 85px 0;
+        }
+
+        .detail-cta-box {
+            padding: 55px 35px;
+            border-radius: 24px;
+            background: var(--detail-green);
+            text-align: center;
+        }
+
+        .detail-cta-box span {
+            color: var(--detail-accent);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .detail-cta-box h2 {
+            max-width: 650px;
+            margin: 18px auto;
+            color: white;
+            font-family: 'Manrope', sans-serif;
+            font-size: clamp(27px, 4vw, 40px);
+        }
+
+        .detail-cta-box p {
+            max-width: 520px;
+            margin: 0 auto 27px;
+            color: #D0E1D8;
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .detail-cta-box .detail-btn {
+            background: var(--detail-accent);
+            color: var(--detail-green);
+        }
+
+        .detail-cta-box .detail-btn:hover {
+            background: white;
+        }
+
+        /* FOOTER */
+
+        .detail-footer {
+            padding: 25px 0;
+            background: #F5F8F6;
+            border-top: 1px solid #E7EEE9;
+        }
+
+        .detail-footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .detail-footer p {
+            color: #7B8981;
+            font-size: 11px;
+        }
+
+        .detail-footer a {
+            color: var(--detail-green);
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 900px) {
+
+            .detail-hero-grid {
+                gap: 35px;
+            }
+
+            .detail-hero-image img {
+                height: 380px;
+            }
+
+            .detail-overview-grid,
+            .process-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+        }
+
+        @media (max-width: 650px) {
+
+            .detail-container {
+                width: 90%;
+            }
+
+            .detail-nav {
+                min-height: 70px;
+            }
+
+            .detail-logo-icon {
+                width: 39px;
+                height: 39px;
+                font-size: 18px;
+            }
+
+            .detail-logo h2 {
+                font-size: 17px;
+            }
+
+            .detail-back {
+                font-size: 11px;
+            }
+
+            .detail-hero {
+                padding: 60px 0;
+            }
+
+            .detail-hero-grid {
+                grid-template-columns: 1fr;
+                gap: 45px;
+            }
+
+            .detail-hero-content {
+                text-align: center;
+            }
+
+            .detail-description {
+                margin-left: auto;
+                margin-right: auto;
+                font-size: 13px;
+            }
+
+            .detail-actions {
+                justify-content: center;
+            }
+
+            .detail-hero-image {
+                width: 90%;
+                margin: auto;
+            }
+
+            .detail-hero-image img {
+                height: 340px;
+                border-radius: 18px;
+            }
+
+            .detail-image-card {
+                left: -15px;
+                bottom: 15px;
+                padding: 12px;
+            }
+
+            .detail-image-card i {
+                width: 35px;
+                height: 35px;
+            }
+
+            .detail-overview,
+            .detail-process {
+                padding: 70px 0;
+            }
+
+            .detail-section-heading {
+                margin-bottom: 35px;
+            }
+
+            .detail-overview-grid,
+            .process-grid {
+                grid-template-columns: 1fr;
+                gap: 17px;
+            }
+
+            .overview-card,
+            .process-card {
+                padding: 25px;
+            }
+
+            .detail-cta {
+                padding: 60px 0;
+            }
+
+            .detail-cta-box {
+                padding: 40px 20px;
+                border-radius: 18px;
+            }
+
+            .detail-footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 360px) {
+
+            .detail-logo h2 {
+                font-size: 14px;
+            }
+
+            .detail-back {
+                font-size: 10px;
+                gap: 5px;
+            }
+
+            .detail-hero h1 {
+                font-size: 34px;
+            }
+
+            .detail-hero-image img {
+                height: 290px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="detail-header">
+        <div class="detail-container detail-nav">
+
+            <a href="index.html" class="detail-logo">
+                <div class="detail-logo-icon">
+                    <i class="fa-solid fa-heart-pulse"></i>
+                </div>
+
+                <div>
+                    <h2>VITALCARE.</h2>
+                    <small>CLINIC & WELLNESS</small>
+                </div>
+            </a>
+
+            <a href="index.html#services" class="detail-back">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Services
+            </a>
+
+        </div>
+    </header>
+
+
+    <!-- SERVICE HERO -->
+
+    <section class="detail-hero">
+
+        <div class="detail-container detail-hero-grid">
+
+            <div class="detail-hero-content">
+
+                <div class="detail-tag">
+                    <span></span>
+                    <span id="serviceCategory">OUR MEDICAL SERVICES</span>
+                </div>
+
+                <h1 id="serviceTitle">
+                    General <span>Consultation</span>
+                </h1>
+
+                <p class="detail-description" id="serviceDescription">
+                    Professional medical consultations and guidance
+                    for your everyday health and wellness needs.
+                </p>
+
+                <div class="detail-actions">
+
+                    <a href="index.html#appointment" class="detail-btn">
+                        Book Appointment
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="index.html#services" class="detail-btn detail-secondary">
+                        Explore Services
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="detail-hero-image">
+
+                <img
+                    id="serviceImage"
+                    src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1000&q=85"
+                    alt="Healthcare consultation"
+                >
+
+                <div class="detail-image-card">
+
+                    <i class="fa-solid fa-heart-pulse"></i>
+
+                    <div>
+                        <strong>Patient First Care</strong>
+                        <small>Your health matters to us</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICE OVERVIEW -->
+
+    <section class="detail-overview">
+
+        <div class="detail-container">
+
+            <div class="detail-section-heading">
+
+                <span>WHAT WE OFFER</span>
+
+                <h2>Complete Care For Your Health</h2>
+
+                <p id="overviewDescription">
+                    Discover our patient-focused healthcare approach
+                    designed to support your health and wellness.
+                </p>
+
+            </div>
+
+
+            <div class="detail-overview-grid" id="overviewGrid">
+
+                <article class="overview-card">
+
+                    <div class="overview-icon">
+                        <i class="fa-solid fa-user-doctor"></i>
+                    </div>
+
+                    <h3>Professional Guidance</h3>
+
+                    <p>
+                        Receive medical guidance and care based on
+                        your individual healthcare needs.
+                    </p>
+
+                </article>
+
+
+                <article class="overview-card">
+
+                    <div class="overview-icon">
+                        <i class="fa-solid fa-clipboard-check"></i>
+                    </div>
+
+                    <h3>Personalized Care</h3>
+
+                    <p>
+                        We focus on understanding your concerns
+                        and supporting your care journey.
+                    </p>
+
+                </article>
+
+
+                <article class="overview-card">
+
+                    <div class="overview-icon">
+                        <i class="fa-solid fa-shield-heart"></i>
+                    </div>
+
+                    <h3>Patient Wellbeing</h3>
+
+                    <p>
+                        Our approach prioritizes patient comfort,
+                        clear communication and wellbeing.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CARE PROCESS -->
+
+    <section class="detail-process">
+
+        <div class="detail-container">
+
+            <div class="detail-section-heading">
+
+                <span>OUR APPROACH</span>
+
+                <h2>Your Care Journey</h2>
+
+                <p>
+                    A simple and supportive process to help you
+                    connect with the right healthcare service.
+                </p>
+
+            </div>
+
+
+            <div class="process-grid">
+
+                <article class="process-card">
+
+                    <div class="process-number">01</div>
+
+                    <h3>Book Your Visit</h3>
+
+                    <p>
+                        Choose your preferred appointment and
+                        share your basic consultation details.
+                    </p>
+
+                </article>
+
+
+                <article class="process-card">
+
+                    <div class="process-number">02</div>
+
+                    <h3>Meet Our Team</h3>
+
+                    <p>
+                        Discuss your concerns with the appropriate
+                        healthcare professional.
+                    </p>
+
+                </article>
+
+
+                <article class="process-card">
+
+                    <div class="process-number">03</div>
+
+                    <h3>Receive Guidance</h3>
+
+                    <p>
+                        Understand the next steps recommended
+                        for your individual healthcare needs.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CALL TO ACTION -->
+
+    <section class="detail-cta" id="detailAppointment">
+
+        <div class="detail-container">
+
+            <div class="detail-cta-box">
+
+                <span>YOUR HEALTH MATTERS</span>
+
+                <h2>Take The Next Step Towards Better Health</h2>
+
+                <p>
+                    Connect with VITALCARE CLINIC and schedule
+                    an appointment with our healthcare team.
+                </p>
+
+                <a href="index.html#appointment" class="detail-btn">
+                    Book Your Appointment
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="detail-footer">
+
+        <div class="detail-container detail-footer-content">
+
+            <p>
+                © <span id="currentYear"></span> VITALCARE CLINIC.
+                All Rights Reserved.
+            </p>
+
+            <a href="index.html">
+                Back to Home
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- SERVICE DATA & DYNAMIC CONTENT -->
+
+    <script>
+
+        const services = {
+
+            general: {
+                category: "GENERAL HEALTHCARE",
+                title: "General Consultation",
+                description:
+                    "Professional medical consultations and guidance for everyday health concerns. Get support in understanding your health needs and planning appropriate next steps.",
+                image:
+                    "https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=1000&q=85",
+                overview:
+                    "Our general consultation service focuses on understanding your health concerns and helping you connect with appropriate medical guidance.",
+                features: [
+                    {
+                        icon: "fa-user-doctor",
+                        title: "Medical Consultation",
+                        text: "Discuss your health concerns and receive professional medical guidance."
+                    },
+                    {
+                        icon: "fa-clipboard-check",
+                        title: "Health Assessment",
+                        text: "Share relevant health information to support an informed consultation."
+                    },
+                    {
+                        icon: "fa-heart-pulse",
+                        title: "Wellness Guidance",
+                        text: "Receive guidance on appropriate next steps for your health."
+                    }
+                ]
+            },
+
+            cardiology: {
+                category: "HEART HEALTH",
+                title: "Cardiology",
+                description:
+                    "Heart health consultations and preventive cardiovascular care. Connect with healthcare professionals to discuss your heart health concerns.",
+                image:
+                    "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85",
+                overview:
+                    "Our cardiology service focuses on cardiovascular health discussions, assessments and appropriate medical guidance.",
+                features: [
+                    {
+                        icon: "fa-heart-pulse",
+                        title: "Heart Health",
+                        text: "Discuss cardiovascular health concerns with a qualified healthcare professional."
+                    },
+                    {
+                        icon: "fa-stethoscope",
+                        title: "Health Assessment",
+                        text: "Get guidance on appropriate heart health assessments."
+                    },
+                    {
+                        icon: "fa-shield-heart",
+                        title: "Preventive Guidance",
+                        text: "Learn about preventive approaches to support cardiovascular wellbeing."
+                    }
+                ]
+            },
+
+            neurology: {
+                category: "BRAIN & NERVOUS SYSTEM",
+                title: "Neurology",
+                description:
+                    "Specialized consultations for neurological health and wellbeing. Get professional guidance for concerns related to the brain and nervous system.",
+                image:
+                    "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=1000&q=85",
+                overview:
+                    "Our neurology service provides consultation and guidance for concerns involving neurological health.",
+                features: [
+                    {
+                        icon: "fa-brain",
+                        title: "Neurological Consultation",
+                        text: "Discuss neurological concerns with an appropriate medical professional."
+                    },
+                    {
+                        icon: "fa-clipboard-list",
+                        title: "Clinical Assessment",
+                        text: "Understand the assessment process based on your reported concerns."
+                    },
+                    {
+                        icon: "fa-hand-holding-medical",
+                        title: "Patient Support",
+                        text: "Receive information about suitable next steps and follow-up care."
+                    }
+                ]
+            },
+
+            pediatrics: {
+                category: "CHILDREN'S HEALTH",
+                title: "Pediatrics",
+                description:
+                    "Dedicated healthcare and wellness support for children. Our pediatric service focuses on supporting children's health through appropriate medical consultations.",
+                image:
+                    "https://images.unsplash.com/photo-1632053002928-191a3e9a4e0c?auto=format&fit=crop&w=1000&q=85",
+                overview:
+                    "Our pediatric service is designed to support children's healthcare needs with a family-focused approach.",
+                features: [
+                    {
+                        icon: "fa-baby",
+                        title: "Child Health",
+                        text: "Discuss your child's healthcare needs with an appropriate medical professional."
+                    },
+                    {
+                        icon: "fa-user-doctor",
+                        title: "Pediatric Guidance",
+                        text: "Get guidance on age-appropriate healthcare concerns."
+                    },
+                    {
+                        icon: "fa-heart",
+                        title: "Family Support",
+                        text: "Support families with clear information and consultation guidance."
+                    }
+                ]
+            },
+
+            laboratory: {
+                category: "DIAGNOSTIC SERVICES",
+                title: "Laboratory Services",
+                description:
+                    "Convenient diagnostic testing and laboratory services. Learn about available tests and how laboratory assessments support medical evaluation.",
+                image:
+                    "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=1000&q=85",
+                overview:
+                    "Our laboratory services section provides information about diagnostic testing and the role of laboratory assessments in healthcare.",
+                features: [
+                    {
+                        icon: "fa-flask",
+                        title: "Diagnostic Testing",
+                        text: "Explore available diagnostic testing services."
+                    },
+                    {
+                        icon: "fa-microscope",
+                        title: "Laboratory Analysis",
+                        text: "Learn how laboratory assessments can support medical evaluation."
+                    },
+                    {
+                        icon: "fa-file-medical",
+                        title: "Test Information",
+                        text: "Get information about test procedures and result discussions."
+                    }
+                ]
+            },
+
+            dental: {
+                category: "ORAL HEALTHCARE",
+                title: "Dental Care",
+                description:
+                    "Oral health consultations and preventive dental care. Explore dental healthcare guidance designed to support your oral wellbeing.",
+                image:
+                    "https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=1000&q=85",
+                overview:
+                    "Our dental care service focuses on oral health consultations and general guidance for maintaining dental wellbeing.",
+                features: [
+                    {
+                        icon: "fa-tooth",
+                        title: "Dental Consultation",
+                        text: "Discuss dental health concerns with an appropriate dental professional."
+                    },
+                    {
+                        icon: "fa-teeth",
+                        title: "Oral Health",
+                        text: "Learn about general oral hygiene and preventive dental care."
+                    },
+                    {
+                        icon: "fa-shield-heart",
+                        title: "Preventive Care",
+                        text: "Understand routine dental care and follow-up recommendations."
+                    }
+                ]
+            }
+
+        };
+
+
+        // GET SERVICE FROM URL
+
+        const params = new URLSearchParams(window.location.search);
+
+        const serviceKey = params.get("service") || "general";
+
+        const service = services[serviceKey] || services.general;
+
+
+        // UPDATE PAGE CONTENT
+
+        document.getElementById("serviceCategory").textContent =
+            service.category;
+
+        document.getElementById("serviceTitle").textContent =
+            service.title;
+
+        document.getElementById("serviceDescription").textContent =
+            service.description;
+
+        document.getElementById("overviewDescription").textContent =
+            service.overview;
+
+        document.getElementById("serviceImage").src =
+            service.image;
+
+        document.getElementById("serviceImage").alt =
+            service.title;
+
+
+        // UPDATE DOCUMENT TITLE
+
+        document.title =
+            service.title + " | VITALCARE CLINIC";
+
+
+        // UPDATE OVERVIEW CARDS
+
+        const overviewGrid = document.getElementById("overviewGrid");
+
+        overviewGrid.innerHTML = service.features.map(feature => {
+
+            return `
+                <article class="overview-card">
+
+                    <div class="overview-icon">
+                        <i class="fa-solid ${feature.icon}"></i>
+                    </div>
+
+                    <h3>${feature.title}</h3>
+
+                    <p>${feature.text}</p>
+
+                </article>
+            `;
+
+        }).join("");
+
+
+        // CURRENT YEAR
+
+        document.getElementById("currentYear").textContent =
+            new Date().getFullYear();
+
+
+        // IMAGE FALLBACK
+
+        document.getElementById("serviceImage").addEventListener("error", function () {
+
+            this.src =
+                "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85";
+
+        });
+
+    </script>
+
+</body>
+</html>
